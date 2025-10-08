@@ -1,0 +1,153 @@
+:root {
+  --bg: #f3f4f6;
+  --card: #ffffff;
+  --accent: #2563eb;
+  --muted: #6b7280;
+  --muted-2: #9ca3af;
+  --danger: #ef4444;
+}
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial;
+  background: var(--bg);
+  color: #111827;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.app {
+  padding: 40px 20px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.card {
+  width: 360px;
+  background: var(--card);
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 6px 20px rgba(15, 23, 42, 0.08);
+}
+.card-title {
+  text-align: center;
+  margin: 0 0 12px 0;
+  font-size: 1.05rem;
+  font-weight: 600;
+}
+.add-row {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+.add-row input {
+  flex: 1;
+  padding: 8px 10px;
+  border: 1px solid #e6e9ef;
+  border-radius: 6px;
+  outline: none;
+  font-size: 14px;
+}
+.add-row .add-btn {
+  padding: 8px 12px;
+  background: var(--accent);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+.tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 12px;
+  justify-content: flex-start;
+}
+.tab {
+  padding: 6px 10px;
+  border-radius: 999px;
+  background: #f3f4f6;
+  border: 1px solid transparent;
+  font-size: 13px;
+  color: var(--muted);
+  cursor: pointer;
+}
+.tab.active {
+  background: var(--accent);
+  color: white;
+  border-color: rgba(0, 0, 0, 0.04);
+}
+.list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 12px 0;
+  min-height: 48px;
+}
+.item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px;
+  background: #ffffff;
+  border-radius: 6px;
+  border: 1px solid #f1f5f9;
+  margin-bottom: 8px;
+}
+.item .left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  flex: 1;
+}
+.item input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+}
+.item .text {
+  font-size: 14px;
+  color: #111827;
+}
+.item.done .text {
+  text-decoration: line-through;
+  color: var(--muted-2);
+}
+.delete {
+  background: transparent;
+  border: none;
+  color: var(--danger);
+  font-size: 13px;
+  padding: 6px 8px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.delete:hover {
+  background: #fff6f6;
+}
+.empty {
+  color: var(--muted);
+  text-align: center;
+  padding: 12px;
+}
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 13px;
+  color: var(--muted);
+  margin-top: 6px;
+}
+.clear-link {
+  background: transparent;
+  border: none;
+  color: var(--accent);
+  cursor: pointer;
+  font-size: 13px;
+}
+.clear-link:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
